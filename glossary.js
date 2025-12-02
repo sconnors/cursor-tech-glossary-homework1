@@ -97,7 +97,7 @@ function renderEntry(entry) {
     ).join(' ');
 
     return `
-        <article class="glossary-entry bg-white rounded-lg shadow-md p-4">
+        <article class="glossary-entry bg-white rounded-lg shadow-md p-4 col-span-12 md:col-span-6 lg:col-span-3 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 hover:shadow-lg">
             <h2 class="text-2xl font-semibold text-gray-900 mb-2">${entry.term}</h2>
             <p class="text-gray-700 mb-4">${entry.description}</p>
             <div class="flex flex-wrap gap-2">
